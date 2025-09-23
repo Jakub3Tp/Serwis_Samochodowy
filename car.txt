@@ -1,0 +1,15 @@
+Lamborghini
+Veneto
+Lambo.jpg
+12000
+450000
+Fiat
+Panda
+fiat.jpg
+12000
+450000
+Skoda
+Kaskada
+skoda.jpg
+12000
+450000
